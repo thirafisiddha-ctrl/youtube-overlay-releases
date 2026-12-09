@@ -143,6 +143,11 @@ Pisahkan facecam &amp; avatar setiap peserta **Discord Call** ke OBS tanpa crop 
   <sub><b>Simulasi Multi-Cam (4 Peserta)</b> — Cam Host lebih besar + indikator &amp; animasi bicara otomatis berpindah saat peserta berbicara</sub>
 </p>
 
+<p align="center">
+  <img src="assets/discordcam/pngtuber-demo.gif" alt="Simulasi Mode PNGTuber 4 Karakter Anime" width="90%" /><br />
+  <sub><b>Simulasi Mode PNGTuber (4 Karakter Anime)</b> — Gambar <i>Idle</i> redup saat diam &amp; otomatis berganti ke pose <i>Talking</i> dengan Stroke, Glow, dan animasi bicara unik</sub>
+</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><img src="assets/discordcam/cyberpunk.gif" alt="Discord Cam Cyberpunk" width="100%" /><br /><sub><b>Cyberpunk 2077</b></sub></td>
