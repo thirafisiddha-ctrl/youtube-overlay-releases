@@ -134,6 +134,11 @@
 
 Pisahkan facecam &amp; avatar setiap peserta **Discord Call** ke OBS tanpa crop manual — bebas atur posisi &amp; ukuran di Canvas `1920×1080`, tahan `Shift` untuk lock aspect ratio, klik kanan untuk menu **Transform**, dan pilih tema frame yang terpisah dari tema Chat Overlay.
 
+<p align="center">
+  <img src="assets/discordcam/multicam-demo.gif" alt="Simulasi Multi-Cam Discord Facecam Isolator" width="90%" /><br />
+  <sub><b>Simulasi Multi-Cam (4 Peserta)</b> — Cam Host lebih besar + indikator &amp; animasi bicara otomatis berpindah saat peserta berbicara</sub>
+</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><img src="assets/discordcam/cyberpunk.gif" alt="Discord Cam Cyberpunk" width="100%" /><br /><sub><b>Cyberpunk 2077</b></sub></td>
