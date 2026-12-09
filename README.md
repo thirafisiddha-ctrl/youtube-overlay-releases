@@ -47,7 +47,7 @@
 
 - **Multi-Platform Live Chat (Zero OAuth):** Gabungkan chat & viewer count **YouTube, Twitch, Kick, TikTok** ke satu Browser Source OBS dengan **21 tema preset** (termasuk *Xepher V3*, *GTA VI*, *FF7 Remake*, *Persona 5*, *Cyberpunk 2077*, dll.).
 - **Donasi & Gadget:** **Saweria**, **Tako**, **CebanMatters**, & **BagiBagi** (Webhook + Alert + Media Share), **StreamElements**, **Streamlabs**, **Trakteer**, **Native Super Chat/Sticker/Bits**, Music Now-Playing, Socials Rotator, Game Detection, Pinned Highlight, & Emote Wall.
-- **Discord Facecam Isolator (BARU):** Tangkap webcam & avatar peserta Discord Call otomatis ke OBS lewat WebRTC lokal — lengkap dengan **1920×1080 Canvas Drag & Resize**, `Shift+Drag` lock rasio & klik kanan menu **Transform** ala OBS, preset ukuran (`16:9`, `1:1`, `9:16`, `4:3`), **22 Preset Tema Frame Terpisah** dengan animasi bicara unik, minimize-to-tray, serta proteksi link eksternal ke browser asli user.
+- **Discord Facecam Isolator (BARU):** Tangkap webcam & avatar peserta Discord Call otomatis ke OBS lewat WebRTC lokal — lengkap dengan **1920×1080 Canvas Drag & Resize**, `Shift+Drag` lock rasio & klik kanan menu **Transform** ala OBS, preset ukuran (`16:9`, `1:1`, `9:16`, `4:3`), **22 Preset Tema Frame Terpisah** dengan animasi bicara unik, **Mode PNGTuber** (import **PNG, GIF, WebP, JPG** untuk *Idle* & *Talking*, auto-match nama Discord, stroke/shadow/glow mengikuti siluet PNG, zoom & geser posisi, efek dim saat diam, & pilihan animasi bicara), minimize-to-tray, serta proteksi link eksternal ke browser asli user.
 - **Extra Overlay:** **Stinger 60fps** (VP9 Alpha + SFX), **Game Pulse** (Deaths/Kills/Boss + Stream Deck/Fifine), **Copyright Shield** (auto ganti BGM berhak cipta), & **Hybrid AI Auto Subtitle** (Mic + Game/OBS Source dengan terjemahan terpisah, tetap aktif di Tray).
 - **Overlay Studio & HUD:** Kanvas All-in-One 16:9 / 9:16 + Monitor HUD transparan untuk streamer 1 layar, pilihan bahasa **ID / EN / 日本語**, & **Auto-Update**.
 
@@ -130,9 +130,13 @@
 
 ---
 
-## 🎥 Discord Facecam Isolator (22 Preset Tema &amp; Animasi Unik)
+## 🎥 Discord Facecam Isolator (22 Preset Tema &amp; Mode PNGTuber)
 
-Pisahkan facecam &amp; avatar setiap peserta **Discord Call** ke OBS tanpa crop manual — bebas atur posisi &amp; ukuran di Canvas `1920×1080`, tahan `Shift` untuk lock aspect ratio, klik kanan untuk menu **Transform**, dan pilih tema frame yang terpisah dari tema Chat Overlay.
+Pisahkan facecam &amp; avatar setiap peserta **Discord Call** ke OBS tanpa crop manual — bebas atur posisi &amp; ukuran di Canvas `1920×1080`, tahan `Shift` untuk lock aspect ratio, klik kanan untuk menu **Transform**, pilih tema frame yang terpisah dari tema Chat Overlay, atau aktifkan **Mode PNGTuber**:
+
+- **Format Didukung:** **PNG (transparan)**, **GIF (animasi)**, **WebP**, &amp; **JPG**.
+- **Slot Diam (Idle) &amp; Bicara (Talking):** Gambar otomatis berganti saat berbicara, lengkap dengan efek **Stroke**, **Shadow**, dan **Glow** yang mengikuti siluet bentuk PNG/GIF.
+- **Kontrol Karakter &amp; Efek:** Zoom/scale &amp; geser posisi PNG tanpa mengubah kotak canvas, efek redup/gelap (*Dim*) saat diam, pilihan animasi bicara (*Bounce, Squash, Pop, Shake, Float*), serta **auto-match nama Discord** sehingga otomatis aktif lagi saat peserta join ulang.
 
 <p align="center">
   <img src="assets/discordcam/multicam-demo.gif" alt="Simulasi Multi-Cam Discord Facecam Isolator" width="90%" /><br />
