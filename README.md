@@ -5,7 +5,7 @@
 <h1 align="center">YouTube Overlay Studio</h1>
 
 <p align="center">
-  All-in-One Live Chat, Donasi, Game HUD, Stinger, Copyright Shield &amp; Auto Subtitle untuk OBS<br />
+  All-in-One Live Chat, Donasi, Discord Facecam Isolator, Game HUD, Stinger, Copyright Shield &amp; Auto Subtitle untuk OBS<br />
   <sub>oleh <b>Thirafi Siddha</b></sub>
 </p>
 
@@ -45,8 +45,9 @@
 
 ## ✨ Ringkasan Fitur
 
-- **Multi-Platform Live Chat (Zero OAuth):** Gabungkan chat & viewer count **YouTube, Twitch, Kick, TikTok** ke satu Browser Source OBS.
-- **Donasi & Gadget:** **Saweria**, **Tako Webhook**, **Trakteer**, **Native Super Chat/Sticker/Bits**, Music Now-Playing, Socials Rotator, Game Detection, Pinned Highlight, & Emote Wall.
+- **Multi-Platform Live Chat (Zero OAuth):** Gabungkan chat & viewer count **YouTube, Twitch, Kick, TikTok** ke satu Browser Source OBS dengan **21 tema preset** (termasuk *Xepher V3*, *GTA VI*, *FF7 Remake*, *Persona 5*, *Cyberpunk 2077*, dll.).
+- **Donasi & Gadget:** **Saweria**, **Tako**, **CebanMatters**, & **BagiBagi** (Webhook + Alert + Media Share), **StreamElements**, **Streamlabs**, **Trakteer**, **Native Super Chat/Sticker/Bits**, Music Now-Playing, Socials Rotator, Game Detection, Pinned Highlight, & Emote Wall.
+- **Discord Facecam Isolator (BARU):** Tangkap webcam & avatar peserta Discord Call otomatis ke OBS lewat WebRTC lokal — lengkap dengan **1920×1080 Canvas Drag & Resize**, `Shift+Drag` lock rasio & klik kanan menu **Transform** ala OBS, preset ukuran (`16:9`, `1:1`, `9:16`, `4:3`), **22 Preset Tema Frame Terpisah** dengan animasi bicara unik, minimize-to-tray, serta proteksi link eksternal ke browser asli user.
 - **Extra Overlay:** **Stinger 60fps** (VP9 Alpha + SFX), **Game Pulse** (Deaths/Kills/Boss + Stream Deck/Fifine), **Copyright Shield** (auto ganti BGM berhak cipta), & **Hybrid AI Auto Subtitle** (Mic + Game/OBS Source dengan terjemahan terpisah, tetap aktif di Tray).
 - **Overlay Studio & HUD:** Kanvas All-in-One 16:9 / 9:16 + Monitor HUD transparan untuk streamer 1 layar, pilihan bahasa **ID / EN / 日本語**, & **Auto-Update**.
 
@@ -123,7 +124,28 @@
     <td align="center"><img src="assets/chat/pokemon.gif" alt="Pokemon" width="100%" /><br /><sub><b>Pokémon Pixel</b></sub></td>
     <td align="center"><img src="assets/chat/suikoden.gif" alt="Suikoden" width="100%" /><br /><sub><b>Suikoden Classic</b></sub></td>
     <td align="center"><img src="assets/chat/fallout.gif" alt="Fallout 4" width="100%" /><br /><sub><b>Fallout 4 Pip-Boy</b></sub></td>
-    <td align="center"><img src="assets/chat/cute.gif" alt="Cute Pastel" width="100%" /><br /><sub><b>Cute Pastel</b></sub></td>
+    <td align="center"><img src="assets/chat/xepher.gif" alt="Xepher V3" width="100%" /><br /><sub><b>Xepher V3</b></sub></td>
+  </tr>
+</table>
+
+---
+
+## 🎥 Discord Facecam Isolator (22 Preset Tema &amp; Animasi Unik)
+
+Pisahkan facecam &amp; avatar setiap peserta **Discord Call** ke OBS tanpa crop manual — bebas atur posisi &amp; ukuran di Canvas `1920×1080`, tahan `Shift` untuk lock aspect ratio, klik kanan untuk menu **Transform**, dan pilih tema frame yang terpisah dari tema Chat Overlay.
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><img src="assets/discordcam/cyberpunk.gif" alt="Discord Cam Cyberpunk" width="100%" /><br /><sub><b>Cyberpunk 2077</b></sub></td>
+    <td align="center" width="25%"><img src="assets/discordcam/p5r.gif" alt="Discord Cam Persona 5" width="100%" /><br /><sub><b>Persona 5</b></sub></td>
+    <td align="center" width="25%"><img src="assets/discordcam/gtavi.gif" alt="Discord Cam GTA VI" width="100%" /><br /><sub><b>GTA VI Vice City</b></sub></td>
+    <td align="center" width="25%"><img src="assets/discordcam/xepher.gif" alt="Discord Cam Xepher V3" width="100%" /><br /><sub><b>Xepher V3</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/discordcam/valorant.gif" alt="Discord Cam Valorant" width="100%" /><br /><sub><b>Valorant Tactical</b></sub></td>
+    <td align="center"><img src="assets/discordcam/ff7.gif" alt="Discord Cam FF7 Remake" width="100%" /><br /><sub><b>FF7 Remake</b></sub></td>
+    <td align="center"><img src="assets/discordcam/fallout.gif" alt="Discord Cam Fallout" width="100%" /><br /><sub><b>Fallout Terminal</b></sub></td>
+    <td align="center"><img src="assets/discordcam/cute.gif" alt="Discord Cam Cute Pastel" width="100%" /><br /><sub><b>Pastel Kawaii</b></sub></td>
   </tr>
 </table>
 
