@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/status-pills.svg" alt="v1.1.15 • Live Downloads • Windows x64 • Zero OAuth • ID / EN / JA" />
+  <img src="assets/status-pills.svg" alt="v2.1.3 • Live Downloads • Windows x64 • Zero OAuth • ID / EN / JA" />
 </p>
 
 <p align="center">
@@ -43,12 +43,23 @@
 
 ---
 
+## 🆕 Pembaruan Terbaru — v2.1.3
+
+- **Tampilan UI lebih rapih:** setiap modul punya daftar **Bagian** di sisi kiri, preset & panduan dibuka sebagai pop-out, pilihan on/off memakai toggle kapsul, dan Overlay Studio lebih lega (Preset Tema pop-out + Monitor HUD melayang).
+- **Dukungan Stream Deck lebih luas:** tab baru **Stream Deck** berisi semua tombol `.exe` dari setiap modul (tinggal seret ke tombol Elgato Stream Deck / Fifine), plus plugin **YouTube Overlay Studio** satu klik yang kini mencakup **Game Pulse, Musik & Copyright Shield, Auto Subtitle, Discord Call (Mute Mic & Deafen), Discord Cam (Fokus Kamera), Donasi per platform (Pause / Ulang / Skip), Alert, Emote Wall & Reload**.
+- **Lainnya:** Alert Box untuk Twitch, Kick & TikTok, split chat per platform di Pop-Out Chat, dan perbaikan tema Overlay Studio.
+
+> Sudah memakai versi lama? Setelah update, buka tab **Stream Deck** lalu klik **Pasang Plugin**, kemudian buka ulang aplikasi Stream Deck / Fifine.
+
+---
+
 ## ✨ Ringkasan Fitur
 
 - **Multi-Platform Live Chat (Zero OAuth):** Gabungkan chat & viewer count **YouTube, Twitch, Kick, TikTok** ke satu Browser Source OBS dengan **21 tema preset** (termasuk *Xepher V3*, *GTA VI*, *FF7 Remake*, *Persona 5*, *Cyberpunk 2077*, dll.).
 - **Donasi & Gadget:** **Saweria**, **Tako**, **CebanMatters**, & **BagiBagi** (Webhook + Alert + Media Share), **StreamElements**, **Streamlabs**, **Trakteer**, **Native Super Chat/Sticker/Bits**, Music Now-Playing, Socials Rotator, Game Detection, Pinned Highlight, & Emote Wall.
 - **Discord Facecam Isolator (BARU):** Tangkap webcam & avatar peserta Discord Call otomatis ke OBS lewat WebRTC lokal — lengkap dengan **1920×1080 Canvas Drag & Resize**, `Shift+Drag` lock rasio & klik kanan menu **Transform** ala OBS, preset ukuran (`16:9`, `1:1`, `9:16`, `4:3`), **22 Preset Tema Frame Terpisah** dengan animasi bicara unik, **Mode PNGTuber** (import **PNG, GIF, WebP, JPG** untuk *Idle* & *Talking*, auto-match nama Discord, stroke/shadow/glow mengikuti siluet PNG, zoom & geser posisi, efek dim saat diam, & pilihan animasi bicara), minimize-to-tray, serta proteksi link eksternal ke browser asli user.
-- **Extra Overlay:** **Stinger 60fps** (VP9 Alpha + SFX), **Game Pulse** (Deaths/Kills/Boss + Stream Deck/Fifine), **Copyright Shield** (auto ganti BGM berhak cipta), & **Hybrid AI Auto Subtitle** (Mic + Game/OBS Source dengan terjemahan terpisah, tetap aktif di Tray).
+- **Extra Overlay:** **Stinger 60fps** (VP9 Alpha + SFX), **Game Pulse** (Deaths/Kills/Boss), **Copyright Shield** (auto ganti BGM berhak cipta), & **Hybrid AI Auto Subtitle** (Mic + Game/OBS Source dengan terjemahan terpisah, tetap aktif di Tray).
+- **Stream Deck & Fifine:** satu tab khusus berisi semua tombol `.exe` + plugin lengkap untuk setiap modul (musik, Discord Call, Discord Cam, donasi per platform, alert, dan lainnya).
 - **Overlay Studio & HUD:** Kanvas All-in-One 16:9 / 9:16 + Monitor HUD transparan untuk streamer 1 layar, pilihan bahasa **ID / EN / 日本語**, & **Auto-Update**.
 
 ---
