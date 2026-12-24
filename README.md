@@ -64,54 +64,69 @@
 
 ---
 
-## 🖥️ Tampilan Aplikasi
-
-<p align="center">
-  <img src="assets/ui-chatstream.png" alt="Overlay Chatstream Dashboard" width="90%" /><br />
-  <sub><b>Overlay Chatstream</b> — Multi-platform live preview, role badges, viewer count &amp; 20 tema preset</sub>
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/ui-studio.png" alt="Overlay Studio Canvas & HUD" width="100%" /><br />
-      <sub><b>Overlay Studio &amp; Monitor HUD</b> — Kanvas 16:9 / 9:16</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/ui-subtitle.png" alt="AI Auto Subtitle" width="100%" /><br />
-      <sub><b>AI Auto Subtitle</b> — Mic + Game / OBS Source Translate</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="assets/ui-donation.png" alt="Overlay Donasi" width="100%" /><br />
-      <sub><b>Overlay Donasi</b> — Saweria, Tako &amp; Super Chat Native</sub>
-    </td>
-    <td align="center">
-      <img src="assets/ui-gadget.png" alt="Overlay Gadget & Emote Wall" width="100%" /><br />
-      <sub><b>Overlay Gadget &amp; Emote Wall</b> — Music, Highlight &amp; Stickers</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="assets/ui-stinger.png" alt="Stinger Transisi 60fps" width="100%" /><br />
-      <sub><b>Stinger Transisi 60fps</b> — WebM Alpha + SFX OBS</sub>
-    </td>
-    <td align="center">
-      <img src="assets/ui-gamepulse.png" alt="Game Pulse HUD" width="100%" /><br />
-      <sub><b>Game Pulse</b> — Counter Deaths/Kills/Win + Stream Deck</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="assets/ui-copyright.png" alt="Copyright Shield" width="100%" /><br />
-      <sub><b>Copyright Shield</b> — Safe BGM &amp; DSP / OBS Filter</sub>
-    </td>
-    <td align="center">
-      <img src="assets/ui-support-dev.png" alt="Multi-Bahasa & Support Dev" width="100%" /><br />
-      <sub><b>Multi-Bahasa (ID / EN / 日本語)</b> &amp; Support Developer</sub>
-    </td>
-  </tr>
+## 🖥️ Tampilan Aplikasi
+
+<p align="center">
+  <img src="assets/ui-chatstream.png" alt="Overlay Chatstream Dashboard" width="90%" /><br />
+  <sub><b>Overlay Chatstream</b> — Chat YouTube, Twitch, Kick &amp; TikTok dalam satu overlay, 21 tema preset</sub>
+</p>
+
+<p align="center">
+  <img src="assets/ui-streamdeck.png" alt="Tab Stream Deck" width="90%" /><br />
+  <sub><b>Stream Deck &amp; Fifine (BARU)</b> — Semua tombol .exe per modul + plugin "YouTube Overlay Studio" satu klik</sub>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/ui-studio.png" alt="Overlay Studio" width="100%" /><br />
+      <sub><b>Overlay Studio</b> — Kanvas 16:9 / 9:16, layer live &amp; Preset Tema pop-out</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/ui-subtitle.png" alt="AI Auto Subtitle" width="100%" /><br />
+      <sub><b>AI Auto Subtitle</b> — Mic + Game / OBS Source Translate</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/ui-donation.png" alt="Overlay Donasi" width="100%" /><br />
+      <sub><b>Overlay Donasi</b> — Saweria, Tako, Super Chat &amp; 10+ platform</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/ui-gadget.png" alt="Overlay Gadget & Emote Wall" width="100%" /><br />
+      <sub><b>Overlay Gadget &amp; Emote Wall</b> — Music, Highlight &amp; efek elemen</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/ui-alertbox.png" alt="Alert Box" width="100%" /><br />
+      <sub><b>Alert Box (BARU)</b> — YouTube, Twitch, Kick &amp; TikTok</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/ui-discordcam.png" alt="Discord Cam Fokus Kamera" width="100%" /><br />
+      <sub><b>Discord Cam</b> — Multi-cam + Fokus Kamera dari Stream Deck</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/ui-stinger.png" alt="Stinger Transisi 60fps" width="100%" /><br />
+      <sub><b>Stinger Transisi 60fps</b> — WebM Alpha + SFX OBS</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/ui-gamepulse.png" alt="Game Pulse HUD" width="100%" /><br />
+      <sub><b>Game Pulse</b> — Counter Deaths/Kills/Win</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/ui-copyright.png" alt="Copyright Shield" width="100%" /><br />
+      <sub><b>Copyright Shield</b> — Safe BGM player &amp; DSP / OBS Filter</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/ui-support-dev.png" alt="Multi-Bahasa & Support Dev" width="100%" /><br />
+      <sub><b>Multi-Bahasa (ID / EN / 日本語)</b> — &amp; Support Developer</sub>
+    </td>
+  </tr>
 </table>
 
 ---
